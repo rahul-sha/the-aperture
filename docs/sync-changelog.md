@@ -4,6 +4,11 @@ What changed in the photo sync (the container `ghcr.io/rahul-sha/the-aperture-sy
 
 When a change to the sync is ready, add a new section at the top with a higher version number: raise the last number for a fix, the middle one for something new, and the first for a change that needs the Dockhand stack edited. After the merge, GitHub builds the image, tags it with that number, and publishes these notes as a release. Dockhand's release notes icon opens that release.
 
+## 1.1.2 (2026-12-06)
+
+- Updated the image tools the sync uses (sharp 0.35.6 and the R2 upload library 3.1185.0) to their latest releases.
+- Nothing about the sync itself changed: same albums, same settings, same photos. In Dockhand, run "Pull + recreate" as usual.
+
 ## 1.1.1 (2026-11-27)
 
 - The sync now runs as a limited user ("node") instead of root, so it has fewer powers inside its container.

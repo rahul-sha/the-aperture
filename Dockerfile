@@ -21,7 +21,7 @@ WORKDIR /app
 # npm is removed afterwards because the sync only needs `node` to run, and
 # npm's own helper packages are what most security scanners flag.
 RUN npm install --no-save --no-audit --no-fund --no-package-lock \
-      sharp@0.35.5 exif-reader@2.0.3 @aws-sdk/client-s3@3.1157.0 \
+      sharp@0.35.6 exif-reader@2.0.3 @aws-sdk/client-s3@3.1185.0 \
  && npm cache clean --force \
  && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
       /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
