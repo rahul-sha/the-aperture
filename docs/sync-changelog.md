@@ -7,6 +7,7 @@ When a change to the sync is ready, add a new section at the top with a higher v
 ## 1.1.3 (2026-12-06)
 
 - The container now starts from Node.js 24 on Debian 13 ("trixie"), instead of Node.js 22 on Debian 12 ("bookworm"). Both are long-term supported; the newer pair gets security fixes for longer.
+- Two updates merged close together no longer make GitHub report a failed build (both tried to publish the same release notes at once).
 - Nothing about the sync itself changed. In Dockhand, run "Pull + recreate" as usual.
 
 ## 1.1.2 (2026-12-06)
