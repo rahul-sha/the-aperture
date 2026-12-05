@@ -23,6 +23,7 @@ Ideas worth keeping, not yet agreed.
 
 ## Done recently
 - 2026-12-06: Next.js 16.5, three.js 0.187, and other packages updated, ready for the 15th Dec Next.js security patch.
+- 2026-12-06: sync container on Node.js 24 and Debian 13.
 - 2026-12-04: Cartographer updated to 0.39.0, with the fixed docs-only build skip (PR #30).
 - 2026-11-27: sync image versioned with release notes, and runs as a limited user (PRs #28 and #29).
 - 2026-11-27: version number on the behind the scenes page, with a check that each visible change raises it (PR #27).

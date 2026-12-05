@@ -74,6 +74,11 @@ jobs:
   publish:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    # Two merges close together start two runs. Run them one after the other,
+    # so the second sees the first's release instead of both trying to make it.
+    concurrency:
+      group: sync-publish
+      cancel-in-progress: false
     permissions:
       contents: write   # to create the GitHub Release
       packages: write   # to publish the image
