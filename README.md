@@ -76,6 +76,11 @@ npm install          # first time only
 npm run dev          # then open http://localhost:3000
 ```
 
+`.npmrc` tells npm (version 11.10 or newer) to skip any package release less
+than 7 days old, which keeps freshly poisoned packages out. Older npm shows a
+warning about it and carries on. Package versions are pinned exactly, and a
+monthly update pull request raises them.
+
 The site reads `content/photos.json`. A copy built from the photos in this
 repository is committed, so the site works straight away.
 
