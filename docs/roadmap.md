@@ -22,6 +22,7 @@ Ideas worth keeping, not yet agreed.
 - Repository tidy-up: delete merged branches, set the repository's website link, and decide whether the full-size photos in `assets/zz_categorised-photos` stay in the public repository.
 
 ## Done recently
+- 2026-12-21: Next.js 16.5.2, the December 2026 security release (five High and three Medium advisories).
 - 2026-12-06: Next.js 16.5, three.js 0.187, and other packages updated, ready for the 15th Dec Next.js security patch.
 - 2026-12-06: sync container on Node.js 24 and Debian 13.
 - 2026-12-04: Cartographer updated to 0.39.0, with the fixed docs-only build skip (PR #30).
