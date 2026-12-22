@@ -164,7 +164,8 @@ after install, and Debian's security updates are applied at build time, so the N
 Rebuilding the image (or running the workflow by hand from GitHub's Actions
 tab) picks up newer Debian fixes. Updates to the website's own packages
 (`package.json`) do not rebuild the image, because the image installs its own
-pinned packages; so an update arrow in Dockhand always means something in the sync changed. A pull request that touches the sync code
+pinned packages. Changes in `scripts/` or `content/` still rebuild it, because
+the image copies both folders, even when the sync itself works the same. A pull request that touches the sync code
 builds the image as a check, with read-only access, so it can never publish it. After a new image, delete
 the older copy in Dockhand's Images page so it is not scanned twice.
 

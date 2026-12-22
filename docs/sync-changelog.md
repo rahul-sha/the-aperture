@@ -7,7 +7,7 @@ When a change to the sync is ready, add a new section at the top with a higher v
 ## 1.1.4 (2026-12-22)
 
 - Rebuilt on the newest Node.js 24 and Debian 13 base, with their latest security fixes. Nothing about the sync itself changed. In Dockhand, run "Pull + recreate" as usual.
-- Website-only updates (such as a Next.js update) no longer rebuild this image, so Dockhand shows an update only when the sync really changed. Before this, the website updates on 7th and 21st Dec each published a new image with no release note.
+- Updates to the website's packages (such as a Next.js update) no longer rebuild this image. Changes to the `scripts` and `content` folders still do, because the image copies them. Before this, the website updates on 7th and 21st Dec each published a new image with no release note.
 
 ## 1.1.3 (2026-12-06)
 
