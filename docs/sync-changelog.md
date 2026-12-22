@@ -4,6 +4,11 @@ What changed in the photo sync (the container `ghcr.io/rahul-sha/the-aperture-sy
 
 When a change to the sync is ready, add a new section at the top with a higher version number: raise the last number for a fix, the middle one for something new, and the first for a change that needs the Dockhand stack edited. After the merge, GitHub builds the image, tags it with that number, and publishes these notes as a release. Dockhand's release notes icon opens that release.
 
+## 1.1.4 (2026-12-22)
+
+- Rebuilt on the newest Node.js 24 and Debian 13 base, with their latest security fixes. Nothing about the sync itself changed. In Dockhand, run "Pull + recreate" as usual.
+- Website-only updates (such as a Next.js update) no longer rebuild this image, so Dockhand shows an update only when the sync really changed. Before this, the website updates on 7th and 21st Dec each published a new image with no release note.
+
 ## 1.1.3 (2026-12-06)
 
 - The container now starts from Node.js 24 on Debian 13 ("trixie"), instead of Node.js 22 on Debian 12 ("bookworm"). Both are long-term supported; the newer pair gets security fixes for longer.
