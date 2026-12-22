@@ -35,7 +35,7 @@ Rahul Sharma's photography portfolio: a quiet 3D walk through his photos, with a
 - This project uses the Cartographer plugin. Its project rules are in `.claude/rules/project-rules.md`, the bug list in `docs/bugs.md`, and the plan in `docs/roadmap.md`.
 - New feature, or a change across several files: show a short plan first and wait for Rahul's OK. Small fixes go straight ahead.
 - Work on a branch with one small pull request per step. Never push to `main`.
-- Before opening a pull request, run `npm test` and make sure it passes, and check the open pull requests for ones that change the same files.
+- Before every push that changes app code, run `npm test` (it builds first) and make sure it passes. Before opening a pull request, check the open pull requests for ones that change the same files.
 - Rahul merges pull requests himself: when one is ready, offer him a Merge card, and merge only after he taps it or says so, checking the checks and conflicts again first.
 - Keep `README.md` true: update it in the same pull request as any change it describes, using the `project-readme` skill.
 - Ask before adding a paid service, an add-on, or anything that runs on a schedule or in a loop.
