@@ -2,14 +2,16 @@
 # ghcr.io/rahul-sha/the-aperture-sync, so the NAS can pull a ready image.
 name: Build sync image
 
+# package.json and package-lock.json are left out on purpose: they belong to
+# the website, and the Dockerfile installs the sync's own pinned packages, so a
+# website-only update must not publish a new image (Dockhand would show an
+# update with nothing changed in the sync).
 on:
   push:
     branches: [main]
     paths:
       - Dockerfile
       - .dockerignore
-      - package.json
-      - package-lock.json
       - scripts/**
       - content/**
       - docs/sync-changelog.md
@@ -20,8 +22,6 @@ on:
     paths:
       - Dockerfile
       - .dockerignore
-      - package.json
-      - package-lock.json
       - scripts/**
       - content/**
       - docs/sync-changelog.md
